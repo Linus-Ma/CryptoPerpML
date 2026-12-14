@@ -1,0 +1,17 @@
+[Unit]
+Description=Run the synthetic CryptoPerpML replay once
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/perplab
+ExecStart=/opt/perplab/.venv/bin/python -E -s -B -m perplab
+DynamicUser=yes
+PrivateNetwork=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+UMask=0077
+Environment=HOME=/tmp
+Environment=OMP_NUM_THREADS=1
+Environment=OPENBLAS_NUM_THREADS=1

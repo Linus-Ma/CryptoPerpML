@@ -1,0 +1,152 @@
+{
+  "coverage": {
+    "instruments": 15,
+    "contract_minutes": 46149001,
+    "feeds": {
+      "trade": {
+        "missing": 1361,
+        "missing_per_million": [
+          0,
+          2,
+          28,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          32,
+          33,
+          33,
+          35,
+          38
+        ],
+        "blocked_intervals": 326
+      },
+      "mark": {
+        "missing": 651,
+        "missing_per_million": [
+          0,
+          8,
+          9,
+          9,
+          10,
+          10,
+          15,
+          15,
+          16,
+          17,
+          17,
+          17,
+          18,
+          18,
+          23
+        ],
+        "blocked_intervals": 58
+      },
+      "index": {
+        "missing": 633,
+        "missing_per_million": [
+          0,
+          8,
+          8,
+          8,
+          9,
+          10,
+          13,
+          14,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18,
+          22
+        ],
+        "blocked_intervals": 53
+      },
+      "premium": {
+        "missing": 2594,
+        "missing_per_million": [
+          0,
+          47,
+          49,
+          52,
+          52,
+          52,
+          55,
+          55,
+          55,
+          56,
+          58,
+          58,
+          71,
+          75,
+          83
+        ],
+        "blocked_intervals": 129
+      }
+    }
+  },
+  "load_tests": [
+    {
+      "window_s": 11.22,
+      "cpu_busy_pct": 76.88,
+      "peak_group_gib": 1.355,
+      "disk_mib": [
+        228.18,
+        24.35
+      ],
+      "network_kib": [
+        0.6,
+        0.37
+      ]
+    },
+    {
+      "window_s": 10.23,
+      "cpu_busy_pct": 78.82,
+      "peak_group_gib": 1.147,
+      "disk_mib": [
+        0.0,
+        1.94
+      ],
+      "network_kib": [
+        65.37,
+        7.46
+      ]
+    }
+  ],
+  "monitor": {
+    "successful_calls_rtt_ms": {
+      "clock": {
+        "p50": 527,
+        "p95": 664,
+        "p99": 681
+      },
+      "catalog": {
+        "p50": 336,
+        "p95": 356,
+        "p99": 378
+      },
+      "bars": {
+        "p50": 164,
+        "p95": 174,
+        "p99": 185
+      }
+    },
+    "scheduled_slots": 864,
+    "healthy": 863,
+    "missing_slot_index": 547,
+    "failed": 0,
+    "weight_header": [
+      115,
+      125,
+      135,
+      145
+    ],
+    "stream_reconnect_s": 2.003,
+    "watcher_restart_s": 4.048,
+    "restores_verified": 4
+  }
+}
